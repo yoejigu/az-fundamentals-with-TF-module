@@ -1,0 +1,15 @@
+setup.py
+pulumi_vnet/__init__.py
+pulumi_vnet/_inputs.py
+pulumi_vnet/_utilities.py
+pulumi_vnet/module.py
+pulumi_vnet/outputs.py
+pulumi_vnet/provider.py
+pulumi_vnet/pulumi-plugin.json
+pulumi_vnet/py.typed
+pulumi_vnet.egg-info/PKG-INFO
+pulumi_vnet.egg-info/SOURCES.txt
+pulumi_vnet.egg-info/dependency_links.txt
+pulumi_vnet.egg-info/not-zip-safe
+pulumi_vnet.egg-info/requires.txt
+pulumi_vnet.egg-info/top_level.txt
