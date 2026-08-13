@@ -15,14 +15,14 @@ config:
 packages:
   azurevm:
     source: terraform-module
-    version: 0.1.8
+    version: 0.2.2
     parameters:
       - Azure/virtual-machine/azurerm
       - 2.0.0
       - azurevm
   vnet:
     source: terraform-module
-    version: 0.1.8
+    version: 0.2.2
     parameters:
       - Azure/avm-res-network-virtualnetwork/azurerm
       - 0.8.1
